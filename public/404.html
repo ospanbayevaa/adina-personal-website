@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>404 — Page not found</title>
+    <link rel="icon" type="image/svg+xml" href="/monogram.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        background: #f7f4ec;
+        color: #161614;
+        font-family: 'Inter', system-ui, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      h1 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: clamp(64px, 14vw, 140px);
+        font-weight: 900;
+        margin: 0;
+        line-height: 1;
+      }
+      p {
+        max-width: 440px;
+        line-height: 1.6;
+        margin: 0;
+        color: #52524a;
+      }
+      a.home {
+        display: inline-block;
+        background: #161614;
+        color: #fdfcf9;
+        text-decoration: none;
+        padding: 12px 28px;
+        border-radius: 9999px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      a.home:hover {
+        background: #e8541f;
+      }
+      .langs {
+        display: flex;
+        gap: 16px;
+        font-size: 14px;
+        color: #7a7a70;
+      }
+      .langs a {
+        color: #52524a;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #0c0c0b;
+          color: #f7f4ec;
+        }
+        p {
+          color: #a8a89e;
+        }
+        .langs a {
+          color: #cfcfc7;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg
+      width="320"
+      height="48"
+      viewBox="0 0 320 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      style="color: #a8a89e"
+    >
+      <g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none">
+        <path d="M8,36 C8,16 28,12 36,21 C44,30 40,40 32,40 M96,36 C96,16 76,12 68,21 C60,30 64,40 72,40" />
+        <path d="M72,36 C72,16 92,12 100,21 C108,30 104,40 96,40 M160,36 C160,16 140,12 132,21 C124,30 128,40 136,40" />
+        <path d="M136,36 C136,16 156,12 164,21 C172,30 168,40 160,40 M224,36 C224,16 204,12 196,21 C188,30 192,40 200,40" />
+        <path d="M200,36 C200,16 220,12 228,21 C236,30 232,40 224,40 M288,36 C288,16 268,12 260,21 C252,30 256,40 264,40" />
+      </g>
+    </svg>
+    <h1>404</h1>
+    <p>
+      This page does not exist.
+      <span lang="kk"> Бұл бет жоқ.</span>
+      <span lang="ru"> Такой страницы нет.</span>
+      <span lang="zh"> 此页面不存在。</span>
+    </p>
+    <a class="home" href="/">Back home · Басты бет · На главную · 返回首页</a>
+    <div class="langs">
+      <a href="/">EN</a>
+      <a href="/?lang=kk">KK</a>
+      <a href="/?lang=ru">RU</a>
+      <a href="/?lang=zh">中文</a>
+    </div>
+  </body>
+</html>

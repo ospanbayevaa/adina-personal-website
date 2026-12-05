@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  body {
+    @apply bg-cream-100 text-ink-800 font-sans antialiased;
+    font-feature-settings: 'kern', 'liga';
+  }
+
+  .dark body {
+    @apply bg-ink-900 text-cream-100;
+  }
+
+  ::selection {
+    @apply bg-accent-400 text-white;
+  }
+
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent-500;
+  }
+}
+
+@layer components {
+  .container-ed {
+    @apply mx-auto w-full max-w-editorial px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply font-sans text-xs uppercase tracking-[0.25em] text-ink-400 dark:text-ink-300;
+  }
+
+  .section-title {
+    @apply font-serif text-4xl font-extrabold leading-[1.1] sm:text-5xl md:text-6xl;
+  }
+
+  .reveal {
+    opacity: 0;
+  }
+
+  .reveal.is-visible {
+    animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      animation: none;
+    }
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: linear-gradient(to right, rgba(22, 22, 20, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(22, 22, 20, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .dark .bg-grid {
+    background-image: linear-gradient(to right, rgba(253, 252, 249, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(253, 252, 249, 0.04) 1px, transparent 1px);
+  }
+
+  .perspective {
+    perspective: 1000px;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}
