@@ -17,7 +17,7 @@ React, TypeScript, Vite, Tailwind CSS, lucide-react icons, Vitest.
 ## Run locally
     npm install
     npm run dev      # development server
-    npm test         # 16 automated tests (Vitest)
+    npm test         # 17 automated tests (Vitest)
     npm run build    # production build into dist/
 
 ## Deploy
