@@ -460,7 +460,7 @@ const kk: Strings = {
   future: {
     eyebrow: 'Арман тізімім',
     title: 'Болашақ жоспарлар',
-    subtitle: 'Бір күні баратын жерлерім.',
+    subtitle: 'Оқу мен мансап: шетелде магистратураға түсуді жоспарлап жүрмін — Big Data, деректер аналитикасына арналған қаржы немесе software бағытында болуы мүмкін — және оны жұмыспен қатар алып жүргім келеді; қазір тәжірибе жинау үшін тағылымдамаларға өтінім беріп жүрмін. Төменде — бір күні барғым келетін жерлер.',
     dreamBadge: 'Арман',
     pinAria: 'Картаға белгі: ',
     mapTitle: 'Арман картаға белгілері',
@@ -824,7 +824,7 @@ const ru: Strings = {
   future: {
     eyebrow: 'Список мечты',
     title: 'Планы на будущее',
-    subtitle: 'Места, где я хочу побывать однажды.',
+    subtitle: 'Учёба и карьера: планирую магистратуру за границей — возможно, Big Data, финансы для аналитики данных или software — и хочу совмещать её с работой; сейчас подаюсь на стажировки, чтобы набраться опыта. Ниже — места, где я хочу побывать однажды.',
     dreamBadge: 'Мечта',
     pinAria: 'Метка на карте: ',
     mapTitle: 'Метки на карте мечты',
@@ -1188,7 +1188,7 @@ const en: Strings = {
   future: {
     eyebrow: 'Bucket list dreams',
     title: 'Future plans',
-    subtitle: 'Places I want to visit one day.',
+    subtitle: 'Study and career: I plan a master’s degree abroad — maybe in Big Data, finance for data analytics or software — combined with work; right now I apply for internships to gain experience. Below are the places I want to visit one day.',
     dreamBadge: 'Dream',
     pinAria: 'Map pin: ',
     mapTitle: 'Dream map pins',
@@ -1628,7 +1628,7 @@ const zh: Strings = {
   future: {
     eyebrow: '心愿清单',
     title: '未来计划',
-    subtitle: '我有一天想去的地方。',
+    subtitle: '学习与职业：我计划出国读硕士——方向可能是大数据（Big Data）、数据分析相关的金融或软件——并希望边读书边工作；目前我在申请各种实习来积累经验。下面是我将来想去的地方。',
     dreamBadge: '梦想',
     pinAria: '地图上的图钉：',
     mapTitle: '梦想地图图钉',
