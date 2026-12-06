@@ -117,4 +117,11 @@ describe('privacy (NFR)', () => {
       expect(t.privacy.text.length, lang).toBeGreaterThan(40);
     }
   });
+  describe('future study and career plans', () => {
+  it('every language describes study and career plans', () => {
+    for (const [lang, t] of all) {
+      expect(t.future.subtitle, lang).toContain('Big Data');
+    }
+  });
+});
 });
